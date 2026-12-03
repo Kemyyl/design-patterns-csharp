@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Evasion.Reservations/Evasion.Reservations.csproj" />
+    <Project Path="src/Evasion.Sejours/Evasion.Sejours.csproj" />
+    <Project Path="src/Evasion.Hebergement/Evasion.Hebergement.csproj" />
+    <Project Path="src/Evasion.Formules/Evasion.Formules.csproj" />
+    <Project Path="src/Evasion.Vols/Evasion.Vols.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Evasion.Reservations.Tests/Evasion.Reservations.Tests.csproj" />
+    <Project Path="tests/Evasion.Sejours.Tests/Evasion.Sejours.Tests.csproj" />
+    <Project Path="tests/Evasion.Hebergement.Tests/Evasion.Hebergement.Tests.csproj" />
+    <Project Path="tests/Evasion.Formules.Tests/Evasion.Formules.Tests.csproj" />
+    <Project Path="tests/Evasion.Vols.Tests/Evasion.Vols.Tests.csproj" />
+  </Folder>
+</Solution>
